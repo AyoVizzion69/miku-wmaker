@@ -1,0 +1,15 @@
+*FTitleBack = (solid, "#39C5BB");
+*FTitleColor = white;
+*UTitleBack = (solid, "#2a9490");
+*UTitleColor = "#cccccc";
+*PTitleBack = (solid, "#2a9490");
+*PTitleColor = "#cccccc";
+*ResizebarBack = (solid, "#2a9490");
+*MenuTitleBack = (solid, "#39C5BB");
+*MenuTitleColor = white;
+*MenuTextBack = (solid, "#1a1a1a");
+*MenuTextColor = white;
+*MenuDisabledColor = "#666666";
+*IconBack = (solid, "#2a9490");
+*IconTitleBack = (solid, "#1a1a1a");
+*IconTitleColor = white;
